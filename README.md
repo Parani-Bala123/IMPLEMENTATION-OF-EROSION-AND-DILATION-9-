@@ -59,11 +59,12 @@ plt.axis('off')
 ```
 
 ## Output:
-<img width="1361" height="885" alt="image" src="https://github.com/user-attachments/assets/a85f4378-4551-4a3a-8280-9109e1d9a8f7" />
-<img width="1356" height="160" alt="image" src="https://github.com/user-attachments/assets/a33e2573-2a15-4f84-a0d6-05ffa63ca58f" />
-<img width="1362" height="553" alt="image" src="https://github.com/user-attachments/assets/d02d4347-7639-4779-bf41-3359bc691b9a" />
-<img width="1352" height="557" alt="image" src="https://github.com/user-attachments/assets/89299d85-3f70-4f4d-b84f-fc10d3e2bfdb" />
-<img width="1367" height="562" alt="image" src="https://github.com/user-attachments/assets/e221e346-a197-46a6-9264-45f2c0d71e4a" />
+<img width="1288" height="890" alt="image" src="https://github.com/user-attachments/assets/beb74c58-2676-4281-9645-76279cd9b01a" />
+<img width="1250" height="81" alt="image" src="https://github.com/user-attachments/assets/a64ed11c-cbdf-4e25-ac86-7724b511a7a2" />
+<img width="1227" height="502" alt="image" src="https://github.com/user-attachments/assets/9e93c2cc-5a9f-4dc9-9c02-5de8c1ca384e" />
+<img width="1228" height="503" alt="image" src="https://github.com/user-attachments/assets/ecb65137-d232-4c70-8b2f-ef63dcada3cb" />
+<img width="1240" height="506" alt="image" src="https://github.com/user-attachments/assets/fb88fc0b-5d41-4de6-aeb8-e92c185ad301" />
+
 
 ## Result
 Erosion and dilation operations were successfully implemented using OpenCV. A black image containing the text "Hello World" was created. The erosion operation reduced the thickness of the text, while the dilation operation increased the thickness of the text. The input, eroded, and dilated images were displayed using Matplotlib.
